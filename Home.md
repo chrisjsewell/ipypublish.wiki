@@ -1,7 +1,7 @@
 A workflow for creating and editing publication ready scientific reports, 
 from one or more Jupyter Notebooks, without leaving the browser!
 
-![](example_workflow.gif)
+![WorkFlow Example](https://github.com/chrisjsewell/ipypublish/blob/master/example_workflow.gif)
 
 ## Workflow
 
