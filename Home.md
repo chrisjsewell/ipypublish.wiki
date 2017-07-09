@@ -3,9 +3,6 @@ from one or more Jupyter Notebooks, without leaving the browser!
 
 ![](example_workflow.gif)
 
-* TOC
-{:toc}
-
 ## Workflow
 
 1. Create a notebook with some content!
