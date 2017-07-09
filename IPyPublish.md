@@ -2,7 +2,7 @@ A workflow for creating and editing publication ready scientific reports from on
 
 ![WorkFlow Example](https://github.com/chrisjsewell/ipypublish/blob/master/example_workflow.gif)
 
-See ![notebooks/Example.ipynb](https://github.com/chrisjsewell/ipypublish/blob/master/notebooks/Example.ipynb) and ![converted/Example.pdf](https://github.com/chrisjsewell/ipypublish/blob/master/converted/Example.pdf) for an example of the potential input/output.
+See [notebooks/Example.ipynb](https://github.com/chrisjsewell/ipypublish/blob/master/notebooks/Example.ipynb) and [converted/Example.pdf](https://github.com/chrisjsewell/ipypublish/blob/master/converted/Example.pdf) for an example of the potential input/output.
 
 ## Workflow
 
@@ -173,7 +173,7 @@ Note, this approach has the implicit contraint that markdown caption cells must 
 
 ## Citations and Bibliography
 
-Using Zotero's Firefox plugin and https://github.com/retorquere/zotero-better-bibtex/releases/tag/1.6.100 for;
+Using Zotero's Firefox plugin and [Zotero Better Bibtex](https://github.com/retorquere/zotero-better-bibtex/releases/tag/1.6.100) for;
 
 - automated .bib file updating 
 - drag and drop cite keys \cite{kirkeminde_thermodynamic_2012}
