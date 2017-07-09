@@ -1,6 +1,6 @@
 # Contents
 
-- [Workflow](#worklow)
+- [Workflow](#workflow)
 - [Setting up the environment](#setting-up-the-environment)
 - [Setting up a Notebook ](#setting-up-a-notebook)
 - [Running run_nbconvert script](#running-run_nbconvert-script)
