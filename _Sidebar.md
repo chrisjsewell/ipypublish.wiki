@@ -7,6 +7,8 @@
 - [Converting Notebooks](#converting-notebooks)
     - [Creating a bespoke converter](#creating-a-bespoke-converter)
 - [Latex Metadata Tags](#latex-metadata-tags)
+    - [Document Tags](#document-tags)
+    - [Cell Tags](#cell-tags)
     - [Captions in a Markdown cell](#captions-in-a-markdown-cell)
 - [Citations and Bibliography](#citations-and-bibliography)
 - [Dealing with external data](#dealing-with-external-data)
